@@ -1,0 +1,39 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Database / dumps
+*.sql
+*.sql.gz
+
+# Uploaded files
+uploads/
+uploads_all/
+storage/uploads/
+storage/uploads_all/
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary
+tmp/
+temp/
+cache/
+
+# Node
+node_modules/
+
+# Credentials / certificates
+*.pem
+*.key
+credentials.json
+service-account*.json
